@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran - NetConek</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+   <!-- Google Fonts untuk Inter -->
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <p class="logo">ASEP<span>NET</span></p>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Beranda</a></li>
+                    <li><a href="paket.html"><i class="fas fa-box"></i> Paket</a></li>
+                    <li><a href="daftar.html" class="active"><i class="fas fa-user-plus"></i> Daftar</a></li>
+                    <li><a href="pembayaran.html"><i class="fas fa-credit-card"></i> Pembayaran</a></li>
+                    <li><a href="tentang.html"><i class="fas fa-info-circle"></i> Tentang</a></li>
+                    <li><a href="kontak.html"><i class="fas fa-address-book"></i> Kontak</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Formulir Pendaftaran</h1>
+            <p>Isi formulir berikut untuk mendaftar layanan internet RT/RW Net. Pastikan data yang Anda masukkan benar.</p>
+        </div>
+    </section>
+
+    <!-- Form Pendaftaran -->
+    <section class="pendaftaran">
+        <div class="container">
+            <div class="form-container">
+                <form id="formDaftar">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap <span class="required">*</span></label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+                        <div class="error-message" id="errorNama"></div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+                            <div class="error-message" id="errorEmail"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telepon">Nomor Telepon <span class="required">*</span></label>
+                            <input type="tel" id="telepon" name="telepon" placeholder="0812-3456-7890" required>
+                            <div class="error-message" id="errorTelepon"></div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="alamat">Alamat Lengkap <span class="required">*</span></label>
+                        <textarea id="alamat" name="alamat" rows="3" placeholder="Masukkan alamat lengkap termasuk RT/RW, Kelurahan, Kecamatan" required></textarea>
+                        <div class="error-message" id="errorAlamat"></div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="rt">RT <span class="required">*</span></label>
+                            <input type="text" id="rt" name="rt" placeholder="Contoh: 05" required>
+                            <div class="error-message" id="errorRT"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="rw">RW <span class="required">*</span></label>
+                            <input type="text" id="rw" name="rw" placeholder="Contoh: 12" required>
+                            <div class="error-message" id="errorRW"></div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="paket">Pilih Paket <span class="required">*</span></label>
+                        <select id="paket" name="paket" required>
+                            <option value="">-- Pilih Paket Internet --</option>
+                            <option value="basic">Paket Basic - 10 Mbps - Rp 110.000/bulan</option>
+                            <option value="pro">Paket Standard - 20 Mbps - Rp 215.000/bulan</option>
+                            <option value="ultra">Paket Advance - 25 Mbps - Rp 260.000/bulan</option>
+                        </select>
+                        <div class="error-message" id="errorPaket"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="periode">Periode Langganan <span class="required">*</span></label>
+                        <select id="periode" name="periode" required>
+                            <option value="">-- Pilih Periode --</option>
+                            <option value="1">1 Bulan</option>
+                            <option value="3">3 Bulan</option>
+                            <option value="6">6 Bulan</option>
+                            <option value="12">12 Bulan</option>
+                        </select>
+                        <div class="error-message" id="errorPeriode"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tanggal">Tanggal Instalasi yang Diinginkan <span class="required">*</span></label>
+                        <input type="date" id="tanggal" name="tanggal" required>
+                        <div class="error-message" id="errorTanggal"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="persetujuan" name="persetujuan" required>
+                            <span>Saya menyetujui <a href="syarat-ketentuan.html">Syarat & Ketentuan</a> dan <a href="kebijakan privasi.html">Kebijakan Privasi</a> AsepNet<span class="required">*</span></span>
+                        </label>
+                        <div class="error-message" id="errorPersetujuan"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary btn-block">Daftar Sekarang</button>
+                    </div>
+                </form>
+
+                <div class="form-info">
+                    <h3>Informasi Pendaftaran</h3>
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h4>Proses Cepat</h4>
+                        <p>Pendaftaran akan diproses dalam 1x24 jam setelah formulir dikirim.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-headset"></i>
+                        <h4>Bantuan Pendaftaran</h4>
+                        <p>Kesulitan mengisi formulir? Hubungi kami di <strong>0838-7221-7520</strong>.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-file-alt"></i>
+                        <h4>Dokumen yang Diperlukan</h4>
+                        <p>Siapkan KTP dan bukti alamat (listrik/PDAM) untuk proses verifikasi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Masih Ada Pertanyaan?</h2>
+            <p>Tim kami siap membantu Anda dalam proses pendaftaran dan pemilihan paket yang tepat.</p>
+            <a href="https://wa.me/6285782580079" class="btn btn-daftar btn-large">Hubungi Kami</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>ASEPNET</h3>
+                    <p>Penyedia layanan RT/RW Net profesional dengan koneksi stabil dan harga terjangkau untuk komunitas.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/uus_dreamer"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/6285782580079"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Tautan Cepat</h3>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="paket.html">Paket Layanan</a></li>
+                        <li><a href="daftar.html">Pendaftaran</a></li>
+                        <li><a href="pembayaran.html">Pembayaran</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Layanan</h3>
+                    <ul>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="kontak.html">Kontak</a></li>
+                        <li><a href="syarat-ketentuan.html">Syarat & Ketentuan</a></li>
+                        <li><a href="kebijakan privasi.html">Kebijakan Privasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Kontak Kami</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Jl. KP. Rajeg Kavling RT 004 RW 003</li>
+                        <li><i class="fas fa-phone"></i><a href="tel:+6283872217520">0838-7221-7520</li></a>
+                        <li><i class="fas fa-envelope"></i><a href="mailto:aseopirdaus@gmail.com">asep.net@gmail.com</li></a>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ASEPNET. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

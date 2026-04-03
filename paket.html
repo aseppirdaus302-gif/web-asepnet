@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paket Layanan - AsepNet</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">ASEP<span>NET</span></a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Beranda</a></li>
+                    <li><a href="paket.html" class="active"><i class="fas fa-box"></i> Paket</a></li>
+                    <li><a href="daftar.html"><i class="fas fa-user-plus"></i> Daftar</a></li>
+                    <li><a href="pembayaran.html"><i class="fas fa-credit-card"></i> Pembayaran</a></li>
+                    <li><a href="tentang.html"><i class="fas fa-info-circle"></i> Tentang</a></li>
+                    <li><a href="kontak.html"><i class="fas fa-address-book"></i> Kontak</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Paket Layanan Internet</h1>
+            <p>Pilih paket yang sesuai dengan kebutuhan Anda. Paket sudah termasuk instalasi gratis untuk langganan 6+ bulan.</p>
+        </div>
+    </section>
+
+    <!-- Paket Section -->
+    <section class="paket">
+        <div class="container">
+            <div class="paket-grid">
+                <!-- Paket Basic -->
+                <div class="paket-card">
+                    <div class="paket-header">
+                        <h3>Paket Basic</h3>
+                        <div class="paket-harga">
+                            <span class="harga">Rp 110.000</span>
+                            <span class="periode">/ bulan</span>
+                        </div>
+                    </div>
+                    <div class="paket-body">
+                        <div class="paket-fiturs">
+                            <p><i class="fas fa-wifi"></i> <strong>10 Mbps</strong> Kecepatan Internet</p>
+                            <p><i class="fas fa-users"></i> Untuk 3-5 perangkat</p>
+                            <p><i class="fas fa-shield-alt"></i> Firewall Dasar</p>
+                            <p><i class="fas fa-infinity"></i> Unlimited Quota</p>
+                        </div>
+                        <a href="daftar.html?paket=basic" class="btn btn-primary btn-block pilih-paket" data-paket="Basic">Pilih Paket</a>
+                    </div>
+                </div>
+
+                <!-- Paket Pro (Recommended) -->
+                <div class="paket-card recommended">
+                    <div class="recommended-badge">Paling Populer</div>
+                    <div class="paket-header">
+                        <h3>Paket Standard</h3>
+                        <div class="paket-harga">
+                            <span class="harga">Rp 215.000</span>
+                            <span class="periode">/ bulan</span>
+                        </div>
+                    </div>
+                    <div class="paket-body">
+                        <div class="paket-fiturs">
+                            <p><i class="fas fa-wifi"></i> <strong>20 Mbps</strong> Kecepatan Internet</p>
+                            <p><i class="fas fa-users"></i> Untuk 4-6 perangkat</p>
+                            <p><i class="fas fa-shield-alt"></i> Firewall Lengkap</p>
+                            <p><i class="fas fa-infinity"></i> Unlimited Quota</p>
+                        </div>
+                        <a href="daftar.html?paket=pro" class="btn btn-primary btn-block pilih-paket" data-paket="Pro">Pilih Paket</a>
+                    </div>
+                </div>
+
+                <!-- Paket Ultra -->
+                <div class="paket-card">
+                    <div class="paket-header">
+                        <h3>Paket Advance</h3>
+                        <div class="paket-harga">
+                            <span class="harga">Rp 260.000</span>
+                            <span class="periode">/ bulan</span>
+                        </div>
+                    </div>
+                    <div class="paket-body">
+                        <div class="paket-fiturs">
+                            <p><i class="fas fa-wifi"></i> <strong>25 Mbps</strong> Kecepatan Internet</p>
+                            <p><i class="fas fa-users"></i> Untuk 6-8 perangkat</p>
+                            <p><i class="fas fa-shield-alt"></i> Firewall Premium</p>
+                            <p><i class="fas fa-infinity"></i> Unlimited Quota</p>
+                        </div>
+                        <a href="daftar.html?paket=ultra" class="btn btn-primary btn-block pilih-paket" data-paket="Ultra">Pilih Paket</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comparison Table -->
+            <div class="comparison">
+                <h2 class="section-title">Perbandingan Paket</h2>
+                <div class="table-container">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Fitur</th>
+                                <th>Basic</th>
+                                <th>Standard</th>
+                                <th>Advance</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Kecepatan</td>
+                                <td>10 Mbps</td>
+                                <td>20 Mbps</td>
+                                <td>25 Mbps</td>
+                            </tr>
+                            <tr>
+                                <td>Harga per bulan</td>
+                                <td>Rp 110.000</td>
+                                <td>Rp 215.000</td>
+                                <td>Rp 260.000</td>
+                            </tr>
+                            <tr>
+                                <td>Jumlah perangkat</td>
+                                <td>3-5</td>
+                                <td>4-6</td>
+                                <td>6-8</td>
+                            </tr>
+                            <tr>
+                                <td>Kategori user</td>
+                                <td>Light</td>
+                                <td>Light-moderate</td>
+                                <td>Moderate</td>
+                            </tr>
+                            <tr>
+                                <td>Firewall</td>
+                                <td>Dasar</td>
+                                <td>Lengkap</td>
+                                <td>Premium</td>
+                            </tr>
+                            <tr>
+                                <td>Cocok untuk</td>
+                                <td>HP + sosmed + YouTube</td>
+                                <td>Streaming HD + meeting</td>
+                                <td>Full HD + game ringan</td>
+                            </tr>
+                            <tr>
+                                <td>Prioritas Bandwidth</td>
+                                <td>Normal</td>
+                                <td>Normal</td>
+                                <td>Lebih stabil</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Catatan -->
+            <div class="paket-note">
+                <h3>Catatan Penting:</h3>
+                <ul>
+                    <li>Harga sudah  termasuk PPN</li>
+                    <li>Instalasi gratis untuk langganan minimal 6 bulan</li>
+                    <li>Pembayaran pertama pemasangan 50.000 termasuk perangkat modem</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Masih Bingung Memilih Paket?</h2>
+            <p>Konsultasikan kebutuhan internet Anda dengan tim kami untuk rekomendasi paket terbaik.</p>
+            <a href="kontak.html" class="btn btn-daftar btn-large">Hubungi Sekarang</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>ASEPNET</h3>
+                    <p>Penyedia layanan RT/RW Net profesional dengan koneksi stabil dan harga terjangkau untuk komunitas.</p>
+                    <div class="social-links">
+                   
+                        <a href="https://instagram.com/uus_dreamer"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/6285782580079"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Tautan Cepat</h3>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="paket.html">Paket Layanan</a></li>
+                        <li><a href="daftar.html">Pendaftaran</a></li>
+                        <li><a href="pembayaran.html">Pembayaran</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Layanan</h3>
+                    <ul>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="kontak.html">Kontak</a></li>
+                        <li><a href="syarat-ketentuan.html">Syarat & Ketentuan</a></li>
+                        <li><a href="kebijakan privasi.html">Kebijakan Privasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Kontak Kami</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Jl. KP. Rajeg Kavling RT 004 RW 003</li>
+                        <li><i class="fas fa-phone"></i><a href="tel:+6283872217520">0838-7221-7520</li></a>
+                        <li><i class="fas fa-envelope"></i><a href="mailto:aseopirdaus@gmail.com">asep.net@gmail.com</li></a>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ASEPNET. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
